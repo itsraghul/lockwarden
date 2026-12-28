@@ -1,5 +1,11 @@
 # lockwarden
 
+## 0.10.1
+
+### Patch Changes
+
+- OSV snapshot refresh 2026-12-28: 4463 entries (+4456 new / −5594 removed, 3mo window)
+
 ## 0.10.0
 
 ### Minor Changes
